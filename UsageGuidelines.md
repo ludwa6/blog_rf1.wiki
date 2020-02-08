@@ -1,7 +1,7 @@
 The web has certain affordances -e.g. Links! Images! - so use them!
 
 ## Linking:
-To distinguish between internal links and external links, the internal links are displayed inline, but external links are implemented as "References" at bottom of page, per [Notes: 1.](#notes)
+To distinguish between internal links and external links, the internal links are displayed inline, but external links are implemented as "References" at bottom of page, per[Note 1.](#notes)
 
 ## Images:
 
