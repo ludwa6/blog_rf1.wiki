@@ -7,6 +7,5 @@ To distinguish between internal links and external links, the internal links are
 
 ![rooster logo](https://github.com/ludwa6/blog_rf1/blob/master/static/images/rooster.jpg)
 
-# Note 1
+# Note 1 https://www.youtube.com/watch?v=hpAJMSS8pvs&list=PLXt-tu7G1H3tLeZgbbUmYjE0_kvbjA4YU&index=2&t=47s)
 
-# 1 https://www.youtube.com/watch?v=hpAJMSS8pvs&list=PLXt-tu7G1H3tLeZgbbUmYjE0_kvbjA4YU&index=2&t=47s)
