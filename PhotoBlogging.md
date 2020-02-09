@@ -8,4 +8,10 @@ Now let's see if i can show a small thumbnail on this page, and then get it to p
 
 <img src="https://i.imgur.com/7ELWAZCt.jpg" onmouseover="this.src='https://i.imgur.com/7ELWAZCh.jpg'" onmouseout="this.src='https://i.imgur.com/7ELWAZCt.jpg'" />
 
+Huh: that didn't quite work as expected; the rollover effect does not work.
+
+Now let's try to embed a post widget in this page:
+
 <blockquote class="imgur-embed-pub" lang="en" data-id="a/jK08leX"><a href="//imgur.com/a/jK08leX">Pocket Garden Redesign/ Reboot</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+
+Huh: that didn't work either... I think because Github doesn't allow embedded scripts in these pages, IIRC. But it work on my blog, as [displayed on this page](https://www.refarmer.net/post/to-chip-or-not-to-chip/).
