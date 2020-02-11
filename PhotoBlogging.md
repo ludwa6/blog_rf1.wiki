@@ -1,12 +1,12 @@
 There's many ways to skin this cat, i guess.... But there's one online service i've grown to like, that seems to satisfy a lot of my requirements in this problem-space, and that is Imgur.com.  You can upload as many pix as you want, super-fast, group them in titled posts (shared or not to the community) with or without captions, change post titles/ image captions/ rearrange photos any time, super easy... And then you can link these posts and images easily in many different ways/ formats.
 
 Test of all image sizes:
-- ![small square](https://i.imgur.com/S0WxWvUs.jpg "almond flowers, small square") small square
-- ![big square](https://i.imgur.com/S0WxWvUb.jpg "almond flowers, big square") big square
-- ![small thumbnail](https://i.imgur.com/S0WxWvUt.jpg "almond flowers, small thumbnail") small thumbnail
-- ![medium thumbnail](https://i.imgur.com/S0WxWvUm.jpg "almond flowers, medium thumbnail") medium thumbnail
-- ![large thumbnail](https://i.imgur.com/S0WxWvUl.jpg "almond flowers, large thumbnail") large thumbnail
-- ![huge thumbnail](https://i.imgur.com/S0WxWvUh.jpg "almond flowers, huge thumbnail") huge thumbnail
+- ![small square](https://i.imgur.com/S0WxWvUs.jpg "almond flowers, small square") small square (code: s)
+- ![big square](https://i.imgur.com/S0WxWvUb.jpg "almond flowers, big square") big square (code: b)
+- ![small thumbnail](https://i.imgur.com/S0WxWvUt.jpg "almond flowers, small thumbnail") small thumbnail (code: t)
+- ![medium thumbnail](https://i.imgur.com/S0WxWvUm.jpg "almond flowers, medium thumbnail") medium thumbnail (code: m)
+- ![large thumbnail](https://i.imgur.com/S0WxWvUl.jpg "almond flowers, large thumbnail") large thumbnail (code: l)
+- ![huge thumbnail](https://i.imgur.com/S0WxWvUh.jpg "almond flowers, huge thumbnail") huge thumbnail (code: h)
 - ![original](https://i.imgur.com/S0WxWvU.jpg "almond flowers, original size") original size
 NB: original is constrained (on this page at least) to size of the large thumbnail
 Smart! i like the way they deliver these different renderings by appending a one-letter unique code for each after the original filename.
