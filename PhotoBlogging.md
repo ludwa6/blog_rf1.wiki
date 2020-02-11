@@ -18,10 +18,11 @@ Huh: that didn't work either... I think because Github doesn't allow embedded sc
 
 Test of all image sizes:
 - ![small square](https://i.imgur.com/S0WxWvUs.jpg "almond flowers, small square") small square
-- ![big square](https://i.imgur.com/S0WxWvUb.jpg "almond flowers, big square")
-- ![small thumbnail](https://i.imgur.com/S0WxWvUt.jpg "almond flowers, small thumbnail")
-- ![medium thumbnail](https://i.imgur.com/S0WxWvUm.jpg "almond flowers, medium thumbnail")
-- ![large thumbnail](https://i.imgur.com/S0WxWvUl.jpg "almond flowers, large thumbnail")
-- ![huge thumbnail](https://i.imgur.com/S0WxWvUh.jpg "almond flowers, huge thumbnail")
-- ![original](https://i.imgur.com/S0WxWvU.jpg "almond flowers, original size")
-Smart: i like the way they deliver these different renderings by appending a one-letter unique code for each after the original filename.
+- ![big square](https://i.imgur.com/S0WxWvUb.jpg "almond flowers, big square") big square
+- ![small thumbnail](https://i.imgur.com/S0WxWvUt.jpg "almond flowers, small thumbnail") small thumbnail
+- ![medium thumbnail](https://i.imgur.com/S0WxWvUm.jpg "almond flowers, medium thumbnail") medium thumbnail
+- ![large thumbnail](https://i.imgur.com/S0WxWvUl.jpg "almond flowers, large thumbnail") large thumbnail
+- ![huge thumbnail](https://i.imgur.com/S0WxWvUh.jpg "almond flowers, huge thumbnail") huge thumbnail
+- ![original](https://i.imgur.com/S0WxWvU.jpg "almond flowers, original size") original size
+NB: original is constrained (on this page at least) to size of the large thumbnail
+Smart! i like the way they deliver these different renderings by appending a one-letter unique code for each after the original filename.
