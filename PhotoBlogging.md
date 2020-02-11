@@ -15,3 +15,7 @@ Now let's try to embed a post widget in this page:
 <blockquote class="imgur-embed-pub" lang="en" data-id="a/jK08leX"><a href="//imgur.com/a/jK08leX">Pocket Garden Redesign/ Reboot</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
 
 Huh: that didn't work either... I think because Github doesn't allow embedded scripts in these pages, IIRC. But it work on my blog, as [displayed on this page](https://www.refarmer.net/post/to-chip-or-not-to-chip/).
+
+Test of all image sizes:
+- ![small thumbnail](https://i.imgur.com/S0WxWvUs.jpg "almond flowers, small thumb")
+- 
